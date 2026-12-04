@@ -1,0 +1,12 @@
+.formulario-compra {
+  max-width: 760px;
+  text-align: left;
+}
+
+.formulario-compra form {
+  background: #f4f4f4;
+}
+
+.formulario-compra h6 {
+  text-align: center;
+}

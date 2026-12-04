@@ -1,0 +1,36 @@
+.fondo-escaners {
+  background-color: rgb(12, 3, 110);
+  padding: 24px 0 8px;
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.carrusel-escaners .tarjeta-escaner {
+  background: #fff;
+  border-radius: 6px;
+  margin: 0 64px;
+  height: 340px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carrusel-escaners .tarjeta-escaner img {
+  max-width: 90%;
+  max-height: 90%;
+  object-fit: contain;
+}
+
+.carrusel-escaners {
+  padding-bottom: 28px;
+}
+
+.carrusel-escaners .carousel-indicators {
+  bottom: 0;
+  margin-bottom: 0;
+}
+
+.nombre-escaner {
+  color: azure;
+  margin: 12px 0 8px;
+}
